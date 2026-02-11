@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frieren</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="left">
+            <img src="logo.png" alt="">
+        </div>
+        <div class="right">
+            <div class="search">
+                <input list="sections" class="search-box" type="text" placeholder="Search">
+                <datalist id="sections">
+                    <option value="Introduction"></option>
+                    <option value="Hero Party"></option>
+                    <option value="Frieren's Party"></option>
+                    <option value="Teachers"></option>
+                </datalist>
+                <input onclick="showSection()" class="search-img" type="image" src="search.png">
+            </div>
+            <div class="profile">
+                <h1>Frieren</h1>
+                <img src="icon.jpg" alt="">
+            </div>
+        </div>
+    </nav>
+    <section id="intro" class="content">
+        <div class="intro-pics floatHidden" data-animation="float-in">
+            <img src="intro.jpg" alt="">
+            <img src="intro 2.jpg" alt="">
+            <img src="intro 3.jpg" alt="">
+            <img src="intro 4.jpg" alt="">
+        </div>
+        <div class="intro-explanation floatHidden" data-animation="float-in">
+            <h1 class="intro-explanation-title">Beyond Journey's End</h1>
+            <h3 class="intro-explanation-text introHidden">Frieren is a mage who has seen empires rise and fall, but her greatest challenge isn't a powerful spell—it's understanding the hearts of the mortals she once called friends. After the death of the Hero Himmel, Frieren realizes how much she missed by staying detached during their ten-year journey. Accompanied by her apprentice Fern and the young warrior Stark, she embarks on a new pilgrimage to the Land Where Souls Rest. It is a story of atonement, the passage of time, and the "useless" magic spells that make life worth living.</h3>
+        </div>
+    </section>
+    <section id="hero" class="content sectionHidden">
+        <div class="hero-intro floatHidden" data-animation="float-in">
+            <h1>Hero Party</h1>
+            <h3>The Hero Party was the legendary group of adventurers, consisting of the human Hero Himmel, dwarven Warrior Eisen, human Priest Heiter, and elven Mage Frieren, who defeated the Demon King after a ten-year-long journey. The party was dissolved after they returned to the Royal Capital, and they reunited fifty years later for one final adventure to see the Era Meteors together.</h3>
+        </div>
+        <div class="hero-profile floatHidden" data-animation="float-in">
+            <img id="frieren" src="hero 1.jpg" alt="">
+            <img id="himmel" src="hero 2.jpg" alt="">
+            <img id="heiter" src="hero 3.jpg" alt="">
+            <img id="eisen" src="hero 4.jpg" alt="">
+        </div>
+        <div class="hero-text hero-frieren-text heroHidden floatHidden" data-animation="float-in">
+            <h3>As the mage who helped defeat the Demon King, Frieren's role in the party was defined by her overwhelming mana and her clinical, almost detached approach to magic. While others fought with passion, she fought with the patience of an elf who knows that time is always on her side.</h3>
+        </div>
+        <div class="hero-text hero-himmel-text heroHidden floatHidden" data-animation="float-in">
+            <h3>While Frieren lives in the span of centuries, Himmel lived for the moment. He was a legendary swordsman who defeated the Demon King, but his true legacy was the "trivial" memories he left behind for his friends to find decades later.</h3>
+        </div>
+        <div class="hero-text hero-heiter-text heroHidden floatHidden" data-animation="float-in">
+            <h3>To round out the party’s soul, we have Heiter, the "Corrupt Priest." He provides the perfect balance of humor and profound wisdom, often acting as the big brother (albeit a slightly tipsy one) to the group. Despite his nickname, Heiter was a man of immense faith—not just in the Goddess, but in the people he loved. He was a master of recovery magic and possessed a mana pool so vast it defied human logic, allowing the party to survive the most grueling battles of their ten-year quest.</h3>
+        </div>
+        <div class="hero-text hero-eisen-text heroHidden floatHidden" data-animation="float-in">
+            <h3>Eisen is a Dwarf whose physical durability is so legendary it borders on the absurd. He once survived a fall from a height that would kill a dragon and walked away with nothing but a headache. Though he claims he was "too scared" to do anything but fight, his courage was the shield that kept the Hero Party alive.</h3>
+        </div>
+    </section>
+</body>
+<script src="js.js"></script>
+</html>
