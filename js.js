@@ -26,7 +26,7 @@ function showSection(){
     const sectionMap = {
         "introduction" : "intro",
         "hero party" : "hero",
-        "frieren's party" : "frieren",
+        "frieren's party" : "current",
         "teachers" : "teachers"
     };
 
@@ -82,8 +82,9 @@ heroImages.forEach((images)=>{
         document.querySelectorAll('.hero-text').forEach(text => {
             text.classList.add('heroHidden');
         })
-        // get the 
+        // get the id of image clicked
         const id = images.id;
+        // show the corresponding images text to the image clicked
         document.querySelector(`.hero-${id}-text`).classList.remove('heroHidden');
         document.querySelector(`.hero-${id}-text`).classList.add('heroTextActive');
     })
